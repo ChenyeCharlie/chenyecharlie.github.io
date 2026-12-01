@@ -20,7 +20,7 @@ redirect_from:
 
 Hi! I am Ye Chen (陈晔), a senior undergraduate student at [Xi&#39;an Jiaotong University (XJTU)](https://www.xjtu.edu.cn/) and [Politecnico di Milano (POLIMI)](https://www.polimi.it/). Currently, I am pursuing a triple Bachelor degree, including a B.Eng in Computer Science and Technology at XJTU (supervised by Prof. [Qin Xia](https://gr.xjtu.edu.cn/en/web/qin.xia/home)) and a Dual B.Arch in Architecture at XJTU and POLIMI (supervised by Prof. [Shanyao Zhu](https://gr.xjtu.edu.cn/en/web/way.zsy)).
 
-It is a great honor that I will join the [State Key Laboratory of Blockchain and Data Security](https://bcds.zju.edu.cn/) in the [College of Computer Science and Technology](http://www.cs.zju.edu.cn/csen/) and the [School of Cyber Science and Technology](https://icsr.zju.edu.cn/) at [Zhejiang University](https://www.zju.edu.cn/) in 2027-Fall to pursue a Ph.D. in Cyber Science and Technology (supervised by Prof. [Kui Ren](https://person.zju.edu.cn/kuiren) and Prof. [Zhan Qin](https://person.zju.edu.cn/qinzhan)).
+It is a great honor that I will join the [State Key Laboratory of Blockchain and Data Security](https://bcds.zju.edu.cn/) in the [College of Computer Science and Technology](http://www.cs.zju.edu.cn/csen/) and the [School of Cyber Science and Technology](https://icsr.zju.edu.cn/) at [Zhejiang University](https://www.zju.edu.cn/) in 2027-Fall to pursue a Ph.D. in Cyber Science and Technology (supervised by Prof. [Kui Ren](https://person.zju.edu.cn/kuiren), Prof. [Zhan Qin](https://person.zju.edu.cn/qinzhan), and Prof. [Yuke Hu](https://yukehu.github.io/)).
 
 I am a research beginner, full of passion and self-motivated. My research interest includes Trustworthy AI, Multimodal LLM, and Agentic System. In addition, I possess a strong curiosity regarding cutting-edge research topics and interdisciplinary applications.
 
@@ -31,21 +31,53 @@ Beside those, I am a keen enthusiast of basketball and swimming. If you would li
 <!-- I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
 # 🔥 News
-- *2026.09*: The work I participated in (CoSec) was announced on Arxiv!
+- *2026.12*: &nbsp;🎉🎉 The work I participated in (CMVF) was accepted by AAAI 2027! Find it in [Arxiv](https://arxiv.org/abs/2607.24354)!
+- *2026.12*: &nbsp;🎉🎉 The work I participated in (TARA) was accepted by AAAI 2027! Find it in [Arxiv](https://arxiv.org/abs/2607.18724)!
+<!-- - *2026.09*: The work I participated in (CoSec) was announced on Arxiv! -->
 - *2026.09*: &nbsp;🎉🎉 The work I participated in (POES) was accept by NeurIPS 2026! Find it in [Arxiv](https://arxiv.org/abs/2604.11328)!
-- *2026.09*: The work I participated in (FGPO) was announced on Arxiv!
-- *2026.08*: The work I participated in (Emoupdate) was announced on Arxiv!
+<!-- - *2026.09*: The work I participated in (FGPO) was announced on Arxiv! -->
+<!-- - *2026.08*: The work I participated in (Emoupdate) was announced on Arxiv! -->
 - *2026.08*: &nbsp;🎉🎉 The work I participated in (SEPO) was accept by EMNLP 2026 Findings! Find it in [Arxiv](https://arxiv.org/abs/2608.28067)!
-- *2026.08*: The work I participated in (HN-Clip) was announced on Arxiv!
-- *2026.07*: The work I participated in (TARA) was announced on Arxiv!
-- *2026.07*: The work I participated in (CMVF) was announced on Arxiv!
-- *2026.04*: &nbsp;🎉🎉 The first work I participated in (POES) was announced on Arxiv!
+<!-- - *2026.08*: The work I participated in (HN-Clip) was announced on Arxiv! -->
+<!-- - *2026.07*: The work I participated in (TARA) was announced on Arxiv! -->
+<!-- - *2026.07*: The work I participated in (CMVF) was announced on Arxiv! -->
+<!-- - *2026.04*: &nbsp;🎉🎉 The first work I participated in (POES) was announced on Arxiv! -->
 
 
 # 📝 Publications 
 
+- [Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization](https://arxiv.org/abs/2607.24354), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Yuexian Zou, Xiaoying Tang, **AAAI 2027**
+- [One Rewrite to Fix Them All? Type-Aware Repair Allocation for Text-to-Image Prompt Optimization](https://arxiv.org/abs/2607.18724), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Shuguang Cui, Xiaoying Tang, **AAAI 2027**
 - [Select Smarter, Not More: Prompt-Aware Evaluation Scheduling with Submodular Guarantees](https://arxiv.org/abs/2604.11328), Xiaoyu Ma, Yiwen Li, Haoyue Liu, Zhichao Wang, **Ye Chen**, Yongxin Guo, Xiaoying Tang, **NeurIPS 2026**
 - [SEPO: Evidence-Grounded Prompt Optimization via Structural Editing](https://arxiv.org/abs/2608.28067), Xiaoyu Ma, Haoyue Liu, Yiwen li, Jionghao Zhu, Zhichao Wang, **Ye Chen**, Xiaoying Tang, **EMNLP 2026 Findings**
+
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/papers/CMVF.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization](https://arxiv.org/pdf/2607.24354)
+
+H Liu, X Ma, **Y Chen**, Y Zou, X Tang*
+
+[**Project**](https://arxiv.org/pdf/2607.24354) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- A framework that lets prompt optimizers inspect failed images during optimization, distill recurring visual blind spots into a reusable text prompt, and improve multimodal performance with no additional inference-time cost.
+</div>
+</div>
+
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/papers/TARA.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[One Rewrite to Fix Them All? Type-Aware Repair Allocation for Text-to-Image Prompt Optimization](https://arxiv.org/pdf/2607.18724)
+
+H Liu, X Ma, **Y Chen**, S Cui, X Tang*
+
+[**Project**](https://arxiv.org/pdf/2607.18724) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- A training-free framework that diagnoses different text-to-image generation failures, routes each to a type-specific repair, and compiles them into a single optimized prompt to improve semantic fidelity with only one additional regeneration.
+</div>
+</div>
 
 
 
@@ -85,8 +117,6 @@ X Ma, H Liu, Y li, J Zhu, Z Wang, **Y Chen**, X Tang*
 - [Why Sample What You Can Enumerate? Exact Policy Optimization for Genomic Tool Selection](https://arxiv.org/abs/2609.10221), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Zhichao Wang, Xiaoying Tang, **Arxiv**
 - [Do SpeechLMs Hear Their Own Opinions? Diagnosing and Mitigating Previous-Belief Contamination in Streaming Emotion Understanding](https://arxiv.org/abs/2608.20769), Haoyue Liu, Zhichao Wang, **Ye Chen**, Haonan Deng, Xiaoying Tang, **Arxiv**
 - [Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval](https://arxiv.org/abs/2608.18521), Haoyue Liu, **Ye Chen**, Zhichao Wang, Xiaoying Tang, **Arxiv**
-- [Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization](https://arxiv.org/abs/2607.24354), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Yuexian Zou, Xiaoying Tang, **Arxiv**
-- [One Rewrite to Fix Them All? Type-Aware Repair Allocation for Text-to-Image Prompt Optimization](https://arxiv.org/abs/2607.18724), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Shuguang Cui, Xiaoying Tang, **Arxiv**
 
 
 
@@ -157,34 +187,6 @@ H Liu, **Y Chen**, Z Wang, X Tang*
 
 [**Project**](https://arxiv.org/pdf/2608.18521) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - HN-CLIP is a method that uses the text encoder's own text-text geometry to construct per-negative adaptive similarity margins.
-</div>
-</div>
-
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge-arxiv">Arxiv</div><img src='images/papers/CMVF.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization](https://arxiv.org/pdf/2607.24354)
-
-H Liu, X Ma, **Y Chen**, Y Zou, X Tang*
-
-[**Project**](https://arxiv.org/pdf/2607.24354) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- A framework that lets prompt optimizers inspect failed images during optimization, distill recurring visual blind spots into a reusable text prompt, and improve multimodal performance with no additional inference-time cost.
-</div>
-</div>
-
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge-arxiv">Arxiv</div><img src='images/papers/TARA.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[One Rewrite to Fix Them All? Type-Aware Repair Allocation for Text-to-Image Prompt Optimization](https://arxiv.org/pdf/2607.18724)
-
-H Liu, X Ma, **Y Chen**, S Cui, X Tang*
-
-[**Project**](https://arxiv.org/pdf/2607.18724) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- A training-free framework that diagnoses different text-to-image generation failures, routes each to a type-specific repair, and compiles them into a single optimized prompt to improve semantic fidelity with only one additional regeneration.
 </div>
 </div>
 
