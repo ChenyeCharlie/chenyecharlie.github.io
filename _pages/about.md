@@ -18,9 +18,9 @@ redirect_from:
 
 # About Me
 
-Hi! I am Ye Chen (陈晔), a senior undergraduate student at [Xi&#39;an Jiaotong University (XJTU)](https://www.xjtu.edu.cn/) and [Politecnico di Milano (POLIMI)](https://www.polimi.it/). Currently, I am pursuing a triple Bachelor degree, including a B.Eng in Computer Science and Technology at XJTU (supervised by Prof. [Qin Xia](https://gr.xjtu.edu.cn/en/web/qin.xia/home)) and a Dual B.Arch in Architecture at XJTU and POLIMI (supervised by Prof. [Shanyao Zhu](https://gr.xjtu.edu.cn/en/web/way.zsy)).
+Hi! I am Ye Chen (陈晔), a senior undergraduate student at [Xi&#39;an Jiaotong University (XJTU)](https://en.xjtu.edu.cn/) and [Politecnico di Milano (POLIMI)](https://www.polimi.it/). Currently, I am pursuing a triple Bachelor degree, including a B.Eng in Computer Science and Technology at XJTU (supervised by Prof. [Qin Xia](https://gr.xjtu.edu.cn/en/web/qin.xia/home)) and a Dual B.Arch in Architecture at XJTU and POLIMI (supervised by Prof. [Shanyao Zhu](https://gr.xjtu.edu.cn/en/web/way.zsy)).
 
-It is a great honor that I will join the [State Key Laboratory of Blockchain and Data Security](https://bcds.zju.edu.cn/) in the [College of Computer Science and Technology](http://www.cs.zju.edu.cn/csen/) and the [School of Cyber Science and Technology](https://icsr.zju.edu.cn/) at [Zhejiang University](https://www.zju.edu.cn/) in 2027-Fall to pursue a Ph.D. in Cyber Science and Technology (supervised by Prof. [Kui Ren](https://person.zju.edu.cn/kuiren), Prof. [Zhan Qin](https://person.zju.edu.cn/qinzhan), and Prof. [Yuke Hu](https://yukehu.github.io/)).
+It is a great honor that I will join the [State Key Laboratory of Blockchain and Data Security](https://bcds.zju.edu.cn/) in the [College of Computer Science and Technology](http://www.en.cs.zju.edu.cn/) and the [School of Cyber Science and Technology](https://icsr.zju.edu.cn/icsren/) at [Zhejiang University](https://www.zju.edu.cn/) in 2027-Fall to pursue a Ph.D. in Cyber Science and Technology (supervised by Prof. [Kui Ren](https://person.zju.edu.cn/en/kuiren), Prof. [Zhan Qin](https://person.zju.edu.cn/en/zhanqin), and Prof. [Yuke Hu](https://yukehu.github.io/)).
 
 I am a research beginner, full of passion and self-motivated. My research interest includes Trustworthy AI, Multimodal LLM, and Agentic System. In addition, I possess a strong curiosity regarding cutting-edge research topics and interdisciplinary applications.
 
@@ -58,7 +58,7 @@ Beside those, I am a keen enthusiast of basketball and swimming. If you would li
 
 [Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization](https://arxiv.org/pdf/2607.24354)
 
-H Liu, X Ma, **Y Chen**, Y Zou, X Tang*
+H Liu, X Ma, **Y Chen**, Y Zou, X Tang
 
 [**Project**](https://arxiv.org/pdf/2607.24354) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - A framework that lets prompt optimizers inspect failed images during optimization, distill recurring visual blind spots into a reusable text prompt, and improve multimodal performance with no additional inference-time cost.
@@ -72,7 +72,7 @@ H Liu, X Ma, **Y Chen**, Y Zou, X Tang*
 
 [One Rewrite to Fix Them All? Type-Aware Repair Allocation for Text-to-Image Prompt Optimization](https://arxiv.org/pdf/2607.18724)
 
-H Liu, X Ma, **Y Chen**, S Cui, X Tang*
+H Liu, X Ma, **Y Chen**, S Cui, X Tang
 
 [**Project**](https://arxiv.org/pdf/2607.18724) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - A training-free framework that diagnoses different text-to-image generation failures, routes each to a type-specific repair, and compiles them into a single optimized prompt to improve semantic fidelity with only one additional regeneration.
@@ -86,7 +86,7 @@ H Liu, X Ma, **Y Chen**, S Cui, X Tang*
 
 [Select Smarter, Not More: Prompt-Aware Evaluation Scheduling with Submodular Guarantees](https://arxiv.org/pdf/2604.11328)
 
-X Ma, Y Li, H Liu, Z Wang, **Y Chen**, Y Guo, X Tang*
+X Ma, Y Li, H Liu, Z Wang, **Y Chen**, Y Guo, X Tang
 
 [**Project**](https://arxiv.org/pdf/2604.11328) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - A framework that treats APO as an online adaptive testing problem to dynamically select the most informative evaluation subsets for higher accuracy and less computational costs. 
@@ -100,7 +100,7 @@ X Ma, Y Li, H Liu, Z Wang, **Y Chen**, Y Guo, X Tang*
 
 [SEPO: Evidence-Grounded Prompt Optimization via Structural Editing](https://arxiv.org/pdf/2608.28067)
 
-X Ma, H Liu, Y li, J Zhu, Z Wang, **Y Chen**, X Tang*
+X Ma, H Liu, Y li, J Zhu, Z Wang, **Y Chen**, X Tang
 
 [**Project**](https://arxiv.org/pdf/2608.28067) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - SEPO is a framework replacing opaque whole-prompt rewrites with structured, evidence-grounded local edits that are traceable, more accurate, and substantially more token-efficient.
@@ -126,7 +126,7 @@ X Ma, H Liu, Y li, J Zhu, Z Wang, **Y Chen**, X Tang*
 
 [CoSec: Benchmarking Agent Security in Communities](https://arxiv.org/pdf/2609.34790)
 
-H Chen, W Dong*, **Y Chen**, J Yao, C Xia, Y Qu, R Wang, F Yuan, C Hamami, C Pan, X Yue, Z Wang, F Ye, C Si, C Shan*
+H Chen, W Dong, **Y Chen**, J Yao, C Xia, Y Qu, R Wang, F Yuan, C Hamami, C Pan, X Yue, Z Wang, F Ye, C Si, C Shan
 
 [**Project**](https://github.com/chenahong/CoSec) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - CoSec is an executable benchmark for evaluating privacy and authorization enforcement in LLM agent systems operating within and across communities.
@@ -140,7 +140,7 @@ H Chen, W Dong*, **Y Chen**, J Yao, C Xia, Y Qu, R Wang, F Yuan, C Hamami, C Pan
 
 [Why Sample What You Can Enumerate? Exact Policy Optimization for Genomic Tool Selection](https://arxiv.org/pdf/2609.10221)
 
-H Liu, X Ma, **Y Chen**, Z Wang, X Tang*
+H Liu, X Ma, **Y Chen**, Z Wang, X Tang
 
 [**Project**](https://arxiv.org/pdf/2609.10221) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - FGPO is a method which scores every tool subset and optimizes the exact action expectation, and precomputes the reward of each question–subset pair into an exhaustive table,
@@ -155,7 +155,7 @@ removing reasoner calls from training.
 
 [Do SpeechLMs Hear Their Own Opinions? Diagnosing and Mitigating Previous-Belief Contamination in Streaming Emotion Understanding](https://arxiv.org/pdf/2608.20769)
 
-H Liu, Z Wang, **Y Chen**, H Deng, X Tang*
+H Liu, Z Wang, **Y Chen**, H Deng, X Tang
 
 [**Project**](https://arxiv.org/pdf/2608.20769) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - Emoupdate is a training-free framework that separates current-audio perception from historical state revision through three components: prior-blind acoustic firewall, evidence-shrunk causal belief filter and decontamination operator.
@@ -169,7 +169,7 @@ H Liu, Z Wang, **Y Chen**, H Deng, X Tang*
 
 [Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval](https://arxiv.org/pdf/2608.18521)
 
-H Liu, **Y Chen**, Z Wang, X Tang*
+H Liu, **Y Chen**, Z Wang, X Tang
 
 [**Project**](https://arxiv.org/pdf/2608.18521) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - HN-CLIP is a method that uses the text encoder's own text-text geometry to construct per-negative adaptive similarity margins.
