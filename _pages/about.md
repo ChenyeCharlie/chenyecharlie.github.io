@@ -48,145 +48,137 @@ Beside those, I am a keen enthusiast of basketball and swimming. If you would li
 
 # 📝 Publications 
 
-<details class="paper">
-<summary>
-  <span class="paper-title">Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval</span>
-  <span class="paper-authors">Haoyue Liu, <strong>Ye Chen</strong>, Zhichao Wang, Xiaoying Tang, <strong>ICLR 2027</strong></span>
-</summary>
-<div class="paper-box">
-  <div class="paper-box-image"><img src="images/papers/HNClip.png" alt="HNClip overview" loading="lazy"></div>
-  <div class="paper-box-text" markdown="1">
+- [Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval](https://arxiv.org/abs/2608.18521), Haoyue Liu, **Ye Chen**, Zhichao Wang, Xiaoying Tang, **ICLR 2027**
+- [Why Sample What You Can Enumerate? Exact Policy Optimization for Genomic Tool Selection](https://arxiv.org/abs/2609.10221), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Zhichao Wang, Xiaoying Tang, **ICLR 2027**
+- [Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization](https://arxiv.org/abs/2607.24354), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Yuexian Zou, Xiaoying Tang, **AAAI 2027**
+- [One Rewrite to Fix Them All? Type-Aware Repair Allocation for Text-to-Image Prompt Optimization](https://arxiv.org/abs/2607.18724), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Shuguang Cui, Xiaoying Tang, **AAAI 2027**
+- [Select Smarter, Not More: Prompt-Aware Evaluation Scheduling with Submodular Guarantees](https://arxiv.org/abs/2604.11328), Xiaoyu Ma, Yiwen Li, Haoyue Liu, Zhichao Wang, **Ye Chen**, Yongxin Guo, Xiaoying Tang, **NeurIPS 2026**
+- [SEPO: Evidence-Grounded Prompt Optimization via Structural Editing](https://arxiv.org/abs/2608.28067), Xiaoyu Ma, Haoyue Liu, Yiwen li, Jionghao Zhu, Zhichao Wang, **Ye Chen**, Xiaoying Tang, **EMNLP 2026 Findings**
 
-HN-CLIP is a method that uses the text encoder's own text-text geometry to construct per-negative adaptive similarity margins.
 
-[arXiv](https://arxiv.org/abs/2608.18521) · [PDF](https://arxiv.org/pdf/2608.18521) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 
-  </div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/papers/HNClip.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval](https://arxiv.org/pdf/2608.18521)
+
+H Liu, **Y Chen**, Z Wang, X Tang
+
+[**Project**](https://arxiv.org/pdf/2608.18521) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- HN-CLIP is a method that uses the text encoder's own text-text geometry to construct per-negative adaptive similarity margins.
 </div>
-</details>
+</div>
 
-<details class="paper">
-<summary>
-  <span class="paper-title">Why Sample What You Can Enumerate? Exact Policy Optimization for Genomic Tool Selection</span>
-  <span class="paper-authors">Haoyue Liu, Xiaoyu Ma, <strong>Ye Chen</strong>, Zhichao Wang, Xiaoying Tang, <strong>ICLR 2027</strong></span>
-</summary>
-<div class="paper-box">
-  <div class="paper-box-image"><img src="images/papers/FGPO.png" alt="FGPO overview" loading="lazy"></div>
-  <div class="paper-box-text" markdown="1">
 
-FGPO is a method which scores every tool subset and optimizes the exact action expectation, and precomputes the reward of each question–subset pair into an exhaustive table,
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/papers/FGPO.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Why Sample What You Can Enumerate? Exact Policy Optimization for Genomic Tool Selection](https://arxiv.org/pdf/2609.10221)
+
+H Liu, X Ma, **Y Chen**, Z Wang, X Tang
+
+[**Project**](https://arxiv.org/pdf/2609.10221) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- FGPO is a method which scores every tool subset and optimizes the exact action expectation, and precomputes the reward of each question–subset pair into an exhaustive table,
 removing reasoner calls from training.
-
-[arXiv](https://arxiv.org/abs/2609.10221) · [PDF](https://arxiv.org/pdf/2609.10221) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-
-  </div>
 </div>
-</details>
-
-<details class="paper">
-<summary>
-  <span class="paper-title">Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization</span>
-  <span class="paper-authors">Haoyue Liu, Xiaoyu Ma, <strong>Ye Chen</strong>, Yuexian Zou, Xiaoying Tang, <strong>AAAI 2027</strong></span>
-</summary>
-<div class="paper-box">
-  <div class="paper-box-image"><img src="images/papers/CMVF.png" alt="CMVF overview" loading="lazy"></div>
-  <div class="paper-box-text" markdown="1">
-
-A framework that lets prompt optimizers inspect failed images during optimization, distill recurring visual blind spots into a reusable text prompt, and improve multimodal performance with no additional inference-time cost.
-
-[arXiv](https://arxiv.org/abs/2607.24354) · [PDF](https://arxiv.org/pdf/2607.24354) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-
-  </div>
 </div>
-</details>
 
-<details class="paper">
-<summary>
-  <span class="paper-title">One Rewrite to Fix Them All? Type-Aware Repair Allocation for Text-to-Image Prompt Optimization</span>
-  <span class="paper-authors">Haoyue Liu, Xiaoyu Ma, <strong>Ye Chen</strong>, Shuguang Cui, Xiaoying Tang, <strong>AAAI 2027</strong></span>
-</summary>
-<div class="paper-box">
-  <div class="paper-box-image"><img src="images/papers/TARA.png" alt="TARA overview" loading="lazy"></div>
-  <div class="paper-box-text" markdown="1">
 
-A training-free framework that diagnoses different text-to-image generation failures, routes each to a type-specific repair, and compiles them into a single optimized prompt to improve semantic fidelity with only one additional regeneration.
 
-[arXiv](https://arxiv.org/abs/2607.18724) · [PDF](https://arxiv.org/pdf/2607.18724) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/papers/CMVF.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
-  </div>
+[Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization](https://arxiv.org/pdf/2607.24354)
+
+H Liu, X Ma, **Y Chen**, Y Zou, X Tang
+
+[**Project**](https://arxiv.org/pdf/2607.24354) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- A framework that lets prompt optimizers inspect failed images during optimization, distill recurring visual blind spots into a reusable text prompt, and improve multimodal performance with no additional inference-time cost.
 </div>
-</details>
-
-<details class="paper">
-<summary>
-  <span class="paper-title">Select Smarter, Not More: Prompt-Aware Evaluation Scheduling with Submodular Guarantees</span>
-  <span class="paper-authors">Xiaoyu Ma, Yiwen Li, Haoyue Liu, Zhichao Wang, <strong>Ye Chen</strong>, Yongxin Guo, Xiaoying Tang, <strong>NeurIPS 2026</strong></span>
-</summary>
-<div class="paper-box">
-  <div class="paper-box-image"><img src="images/papers/POES.png" alt="POES overview" loading="lazy"></div>
-  <div class="paper-box-text" markdown="1">
-
-A framework that treats APO as an online adaptive testing problem to dynamically select the most informative evaluation subsets for higher accuracy and less computational costs.
-
-[arXiv](https://arxiv.org/abs/2604.11328) · [PDF](https://arxiv.org/pdf/2604.11328) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-
-  </div>
 </div>
-</details>
 
-<details class="paper">
-<summary>
-  <span class="paper-title">SEPO: Evidence-Grounded Prompt Optimization via Structural Editing</span>
-  <span class="paper-authors">Xiaoyu Ma, Haoyue Liu, Yiwen li, Jionghao Zhu, Zhichao Wang, <strong>Ye Chen</strong>, Xiaoying Tang, <strong>EMNLP 2026 Findings</strong></span>
-</summary>
-<div class="paper-box">
-  <div class="paper-box-image"><img src="images/papers/SEPO.png" alt="SEPO overview" loading="lazy"></div>
-  <div class="paper-box-text" markdown="1">
 
-SEPO is a framework replacing opaque whole-prompt rewrites with structured, evidence-grounded local edits that are traceable, more accurate, and substantially more token-efficient.
 
-[arXiv](https://arxiv.org/abs/2608.28067) · [PDF](https://arxiv.org/pdf/2608.28067) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/papers/TARA.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
-  </div>
+[One Rewrite to Fix Them All? Type-Aware Repair Allocation for Text-to-Image Prompt Optimization](https://arxiv.org/pdf/2607.18724)
+
+H Liu, X Ma, **Y Chen**, S Cui, X Tang
+
+[**Project**](https://arxiv.org/pdf/2607.18724) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- A training-free framework that diagnoses different text-to-image generation failures, routes each to a type-specific repair, and compiles them into a single optimized prompt to improve semantic fidelity with only one additional regeneration.
 </div>
-</details>
+</div>
+
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/papers/POES.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Select Smarter, Not More: Prompt-Aware Evaluation Scheduling with Submodular Guarantees](https://arxiv.org/pdf/2604.11328)
+
+X Ma, Y Li, H Liu, Z Wang, **Y Chen**, Y Guo, X Tang
+
+[**Project**](https://arxiv.org/pdf/2604.11328) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- A framework that treats APO as an online adaptive testing problem to dynamically select the most informative evaluation subsets for higher accuracy and less computational costs. 
+</div>
+</div>
+
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026 Findings</div><img src='images/papers/SEPO.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[SEPO: Evidence-Grounded Prompt Optimization via Structural Editing](https://arxiv.org/pdf/2608.28067)
+
+X Ma, H Liu, Y li, J Zhu, Z Wang, **Y Chen**, X Tang
+
+[**Project**](https://arxiv.org/pdf/2608.28067) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- SEPO is a framework replacing opaque whole-prompt rewrites with structured, evidence-grounded local edits that are traceable, more accurate, and substantially more token-efficient.
+</div>
+</div>
+
+
 
 # 📝 Preprints
 
 <!-- - [OMNICE: BENCHMARKING OMNI-MODAL MODELS WITH CRITICAL EVIDENCE REASONING UNDER NAT-URAL INTERFERENCE](), Jiezhi Yao, Wenhui Dong, Chenglong Pan, Fudong Yuan, Renxiang Wang, Yuwen Qu, Ming Zhao, Hao Chen, **Ye Chen**, Camil Hamami, Chenbo Xia, Xinquan Yue, Ziyu Wang, Fengyu Ye, Chenyang Si, Caifeng Shan, **arXiv**
-<details class="paper">
-<summary>
-  <span class="paper-title">CoSec: Benchmarking Agent Security in Communities</span>
-  <span class="paper-authors">Hao Chen, Wenhui Dong, <strong>Ye Chen</strong>, Jiezhi Yao, Chenbo Xia, Yuwen Qu, Renxiang Wang, Fudong Yuan, Camil Hamami, Chenglong Pan, Xinquan Yue, Ziyu Wang, Fengyu Ye, Chenyang Si, Caifeng Shan, <strong>arXiv</strong></span>
-</summary>
-<div class="paper-box">
-  <div class="paper-box-image"><img src="images/papers/CoSec.png" alt="CoSec overview" loading="lazy"></div>
-  <div class="paper-box-text" markdown="1">
+- [Which Constraints Are Missing? Ask the Verifier: Graded Rewards for Multi-Constraint Music Generation](), Haoyue Liu, **Ye Chen**, Zhichao Wang, Xiaoyu Ma, Haoran Shou, Xiaoying Tang, **arXiv** -->
+- [CoSec: Benchmarking Agent Security in Communities](https://arxiv.org/abs/2609.34790), Hao Chen, Wenhui Dong, **Ye Chen**, Jiezhi Yao, Chenbo Xia, Yuwen Qu, Renxiang Wang, Fudong Yuan, Camil Hamami, Chenglong Pan, Xinquan Yue, Ziyu Wang, Fengyu Ye, Chenyang Si, Caifeng Shan, **arXiv**
+- [Do SpeechLMs Hear Their Own Opinions? Diagnosing and Mitigating Previous-Belief Contamination in Streaming Emotion Understanding](https://arxiv.org/abs/2608.20769), Haoyue Liu, Zhichao Wang, **Ye Chen**, Haonan Deng, Xiaoying Tang, **arXiv**
 
-CoSec is an executable benchmark for evaluating privacy and authorization enforcement in LLM agent systems operating within and across communities.
 
-[arXiv](https://arxiv.org/abs/2609.34790) · [PDF](https://arxiv.org/pdf/2609.34790) · [Project](https://github.com/chenahong/CoSec) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 
-  </div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge-arxiv">arXiv</div><img src='images/papers/CoSec.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[CoSec: Benchmarking Agent Security in Communities](https://arxiv.org/pdf/2609.34790)
+
+H Chen, W Dong, **Y Chen**, J Yao, C Xia, Y Qu, R Wang, F Yuan, C Hamami, C Pan, X Yue, Z Wang, F Ye, C Si, C Shan
+
+[**Project**](https://github.com/chenahong/CoSec) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- CoSec is an executable benchmark for evaluating privacy and authorization enforcement in LLM agent systems operating within and across communities.
 </div>
-</details>
-
-<details class="paper">
-<summary>
-  <span class="paper-title">Do SpeechLMs Hear Their Own Opinions? Diagnosing and Mitigating Previous-Belief Contamination in Streaming Emotion Understanding</span>
-  <span class="paper-authors">Haoyue Liu, Zhichao Wang, <strong>Ye Chen</strong>, Haonan Deng, Xiaoying Tang, <strong>arXiv</strong></span>
-</summary>
-<div class="paper-box">
-  <div class="paper-box-image"><img src="images/papers/Emoupdate.png" alt="Emoupdate overview" loading="lazy"></div>
-  <div class="paper-box-text" markdown="1">
-
-Emoupdate is a training-free framework that separates current-audio perception from historical state revision through three components: prior-blind acoustic firewall, evidence-shrunk causal belief filter and decontamination operator.
-
-[arXiv](https://arxiv.org/abs/2608.20769) · [PDF](https://arxiv.org/pdf/2608.20769) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-
-  </div>
 </div>
-</details>
+
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge-arxiv">arXiv</div><img src='images/papers/Emoupdate.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Do SpeechLMs Hear Their Own Opinions? Diagnosing and Mitigating Previous-Belief Contamination in Streaming Emotion Understanding](https://arxiv.org/pdf/2608.20769)
+
+H Liu, Z Wang, **Y Chen**, H Deng, X Tang
+
+[**Project**](https://arxiv.org/pdf/2608.20769) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- Emoupdate is a training-free framework that separates current-audio perception from historical state revision through three components: prior-blind acoustic firewall, evidence-shrunk causal belief filter and decontamination operator.
+</div>
+</div>
+
+
 
 # 🎖 Honors and Awards
 
