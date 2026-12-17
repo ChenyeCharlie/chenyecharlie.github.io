@@ -40,51 +40,69 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
+.paper {
+    border-bottom: 1px solid $border-color;
+
+    summary {
+        position: relative;
+        padding: .85em 0 .85em 1.4em;
+        cursor: pointer;
+        list-style: none;
+
+        &::-webkit-details-marker { display: none; }
+
+        &::before {
+            content: "";
+            position: absolute;
+            left: .2em;
+            top: 1.3em;
+            width: .5em;
+            height: .5em;
+            border: solid $link-color;
+            border-width: 0 2px 2px 0;
+            transform: rotate(-45deg);
+        }
+    }
+
+    &[open] summary::before { transform: rotate(45deg); }
+
+    .paper-title {
+        display: block;
+        font-weight: bold;
+        color: $link-color;
+    }
+
+    summary:hover .paper-title,
+    summary:focus-visible .paper-title { color: $link-color-hover; }
+
+    .paper-authors {
+        display: block;
+        margin-top: .25em;
+        font-size: .9em;
+    }
+}
+
 .paper-box {
     display: flex;
-    justify-content: left;
+    flex-direction: column-reverse;
     align-items: center;
-    flex-direction: row;
-    flex-wrap: wrap;
-    border-bottom: 1px #efefef solid;
-    padding: 2em 0 2em 0;
-    
+    padding-bottom: 1.25em;
 
-    .paper-box-image{
-        justify-content: center;
-        display: flex;
+    img {
         width: 100%;
-        order: 2;
-        img {
-            max-width: 400px;
-            box-shadow: 3px 3px 6px #888;
-            object-fit: cover;
-        }
+        max-width: 400px;
+        box-shadow: 3px 3px 6px #888;
     }
-    
-    .paper-box-text{
-        max-width: 100%;
-        order: 1;
-    }
-    
+
     @include breakpoint($medium) {
-        .paper-box-image{
-            justify-content: left;
-            min-width: 200px;
-            max-width: 40%;
-            order: 1;
-        }
-        
-        .paper-box-text{
-            justify-content: left;
+        flex-direction: row;
+
+        .paper-box-image { width: 40%; }
+        .paper-box-text {
+            width: 60%;
             padding-left: 2em;
-            max-width: 60%;
-            order: 2;
         }
-
     }
-
-
 }
 
 $scroll_offset : 2em;
@@ -95,19 +113,4 @@ h1:before, .anchor:before {
     width: 0; 
     height: $scroll_offset; 
     margin-top: -$scroll_offset;
-}
-
-.badge {
-    padding-left: 1rem;
-    padding-right: 1rem;
-    position: absolute;
-    margin-top: .5em;
-    margin-left: -.5em;
-    color: white;
-    background-color: #00369f;
-    font-size: .8em;
-}
-
-.badge-arxiv {
-    background-color: #B31B1B;
 }
