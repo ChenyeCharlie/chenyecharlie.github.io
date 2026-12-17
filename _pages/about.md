@@ -31,6 +31,8 @@ Beside those, I am a keen enthusiast of basketball and swimming. If you would li
 <!-- I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 The work I participated in (HN-Clip) was accepted by ICLR 2027! Find it in [arXiv](https://arxiv.org/abs/2608.18521)!
+- *2026.12*: &nbsp;🎉🎉 The work I participated in (FGPO) was accepted by ICLR 2027! Find it in [arXiv](https://arxiv.org/abs/2609.10221)!
 - *2026.12*: &nbsp;🎉🎉 The work I participated in (CMVF) was accepted by AAAI 2027! Find it in [arXiv](https://arxiv.org/abs/2607.24354)!
 - *2026.12*: &nbsp;🎉🎉 The work I participated in (TARA) was accepted by AAAI 2027! Find it in [arXiv](https://arxiv.org/abs/2607.18724)!
 <!-- - *2026.09*: The work I participated in (CoSec) was announced on arXiv! -->
@@ -46,10 +48,41 @@ Beside those, I am a keen enthusiast of basketball and swimming. If you would li
 
 # 📝 Publications 
 
+- [Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval](https://arxiv.org/abs/2608.18521), Haoyue Liu, **Ye Chen**, Zhichao Wang, Xiaoying Tang, **ICLR 2027**
+- [Why Sample What You Can Enumerate? Exact Policy Optimization for Genomic Tool Selection](https://arxiv.org/abs/2609.10221), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Zhichao Wang, Xiaoying Tang, **ICLR 2027**
 - [Are Prompt Optimizers Blind? Cross-Modal Visual Feedback for Automatic Prompt Optimization](https://arxiv.org/abs/2607.24354), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Yuexian Zou, Xiaoying Tang, **AAAI 2027**
 - [One Rewrite to Fix Them All? Type-Aware Repair Allocation for Text-to-Image Prompt Optimization](https://arxiv.org/abs/2607.18724), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Shuguang Cui, Xiaoying Tang, **AAAI 2027**
 - [Select Smarter, Not More: Prompt-Aware Evaluation Scheduling with Submodular Guarantees](https://arxiv.org/abs/2604.11328), Xiaoyu Ma, Yiwen Li, Haoyue Liu, Zhichao Wang, **Ye Chen**, Yongxin Guo, Xiaoying Tang, **NeurIPS 2026**
 - [SEPO: Evidence-Grounded Prompt Optimization via Structural Editing](https://arxiv.org/abs/2608.28067), Xiaoyu Ma, Haoyue Liu, Yiwen li, Jionghao Zhu, Zhichao Wang, **Ye Chen**, Xiaoying Tang, **EMNLP 2026 Findings**
+
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/papers/HNClip.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval](https://arxiv.org/pdf/2608.18521)
+
+H Liu, **Y Chen**, Z Wang, X Tang
+
+[**Project**](https://arxiv.org/pdf/2608.18521) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- HN-CLIP is a method that uses the text encoder's own text-text geometry to construct per-negative adaptive similarity margins.
+</div>
+</div>
+
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/papers/FGPO.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Why Sample What You Can Enumerate? Exact Policy Optimization for Genomic Tool Selection](https://arxiv.org/pdf/2609.10221)
+
+H Liu, X Ma, **Y Chen**, Z Wang, X Tang
+
+[**Project**](https://arxiv.org/pdf/2609.10221) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
+- FGPO is a method which scores every tool subset and optimizes the exact action expectation, and precomputes the reward of each question–subset pair into an exhaustive table,
+removing reasoner calls from training.
+</div>
+</div>
 
 
 
@@ -114,9 +147,7 @@ X Ma, H Liu, Y li, J Zhu, Z Wang, **Y Chen**, X Tang
 <!-- - [OMNICE: BENCHMARKING OMNI-MODAL MODELS WITH CRITICAL EVIDENCE REASONING UNDER NAT-URAL INTERFERENCE](), Jiezhi Yao, Wenhui Dong, Chenglong Pan, Fudong Yuan, Renxiang Wang, Yuwen Qu, Ming Zhao, Hao Chen, **Ye Chen**, Camil Hamami, Chenbo Xia, Xinquan Yue, Ziyu Wang, Fengyu Ye, Chenyang Si, Caifeng Shan, **arXiv**
 - [Which Constraints Are Missing? Ask the Verifier: Graded Rewards for Multi-Constraint Music Generation](), Haoyue Liu, **Ye Chen**, Zhichao Wang, Xiaoyu Ma, Haoran Shou, Xiaoying Tang, **arXiv** -->
 - [CoSec: Benchmarking Agent Security in Communities](https://arxiv.org/abs/2609.34790), Hao Chen, Wenhui Dong, **Ye Chen**, Jiezhi Yao, Chenbo Xia, Yuwen Qu, Renxiang Wang, Fudong Yuan, Camil Hamami, Chenglong Pan, Xinquan Yue, Ziyu Wang, Fengyu Ye, Chenyang Si, Caifeng Shan, **arXiv**
-- [Why Sample What You Can Enumerate? Exact Policy Optimization for Genomic Tool Selection](https://arxiv.org/abs/2609.10221), Haoyue Liu, Xiaoyu Ma, **Ye Chen**, Zhichao Wang, Xiaoying Tang, **arXiv**
 - [Do SpeechLMs Hear Their Own Opinions? Diagnosing and Mitigating Previous-Belief Contamination in Streaming Emotion Understanding](https://arxiv.org/abs/2608.20769), Haoyue Liu, Zhichao Wang, **Ye Chen**, Haonan Deng, Xiaoying Tang, **arXiv**
-- [Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval](https://arxiv.org/abs/2608.18521), Haoyue Liu, **Ye Chen**, Zhichao Wang, Xiaoying Tang, **arXiv**
 
 
 
@@ -135,21 +166,6 @@ H Chen, W Dong, **Y Chen**, J Yao, C Xia, Y Qu, R Wang, F Yuan, C Hamami, C Pan,
 
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge-arxiv">arXiv</div><img src='images/papers/FGPO.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Why Sample What You Can Enumerate? Exact Policy Optimization for Genomic Tool Selection](https://arxiv.org/pdf/2609.10221)
-
-H Liu, X Ma, **Y Chen**, Z Wang, X Tang
-
-[**Project**](https://arxiv.org/pdf/2609.10221) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- FGPO is a method which scores every tool subset and optimizes the exact action expectation, and precomputes the reward of each question–subset pair into an exhaustive table,
-removing reasoner calls from training.
-</div>
-</div>
-
-
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge badge-arxiv">arXiv</div><img src='images/papers/Emoupdate.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -159,20 +175,6 @@ H Liu, Z Wang, **Y Chen**, H Deng, X Tang
 
 [**Project**](https://arxiv.org/pdf/2608.20769) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
 - Emoupdate is a training-free framework that separates current-audio perception from historical state revision through three components: prior-blind acoustic firewall, evidence-shrunk causal belief filter and decontamination operator.
-</div>
-</div>
-
-
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge-arxiv">arXiv</div><img src='images/papers/HNClip.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Which Negatives Matter? Ask Your Text Encoder: Adaptive Similarity Margins for Dense-Caption Retrieval](https://arxiv.org/pdf/2608.18521)
-
-H Liu, **Y Chen**, Z Wang, X Tang
-
-[**Project**](https://arxiv.org/pdf/2608.18521) <strong><span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span></strong>
-- HN-CLIP is a method that uses the text encoder's own text-text geometry to construct per-negative adaptive similarity margins.
 </div>
 </div>
 
