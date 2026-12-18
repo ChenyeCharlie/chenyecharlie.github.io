@@ -20,7 +20,7 @@ redirect_from:
 
 Hi! I am Ye Chen (陈晔), a senior undergraduate student at [Xi&#39;an Jiaotong University (XJTU)](https://en.xjtu.edu.cn/) and [Politecnico di Milano (POLIMI)](https://www.polimi.it/). Currently, I am pursuing a triple Bachelor degree, including a B.Eng in Computer Science and Technology at XJTU (supervised by Prof. [Qin Xia](https://gr.xjtu.edu.cn/en/web/qin.xia/home)) and a Dual B.Arch in Architecture at XJTU and POLIMI (supervised by Prof. [Shanyao Zhu](https://gr.xjtu.edu.cn/en/web/way.zsy)).
 
-It is a great honor that I will join the [State Key Laboratory of Blockchain and Data Security](https://bcds.zju.edu.cn/) in the [College of Computer Science and Technology](http://www.en.cs.zju.edu.cn/) and the [School of Cyber Science and Technology](https://icsr.zju.edu.cn/icsren/) at [Zhejiang University](https://www.zju.edu.cn/) in 2027-Fall to pursue a Ph.D. in Cyber Science and Technology (supervised by Prof. [Kui Ren](https://person.zju.edu.cn/en/kuiren), Prof. [Zhan Qin](https://person.zju.edu.cn/en/zhanqin), and Prof. [Yuke Hu](https://yukehu.github.io/)).
+It is a great honor that I will join the [State Key Laboratory of Blockchain and Data Security](https://bcds.zju.edu.cn/) in the [College of Computer Science and Technology](http://www.en.cs.zju.edu.cn/) and the [School of Cyber Science and Technology](https://icsr.zju.edu.cn/icsren/) at [Zhejiang University](https://www.zju.edu.cn/) in 2027-Fall to pursue a Ph.D. in Cyberspace Security (supervised by Prof. [Kui Ren](https://person.zju.edu.cn/en/kuiren), Prof. [Zhan Qin](https://person.zju.edu.cn/en/zhanqin), and Prof. [Yuke Hu](https://yukehu.github.io/)).
 
 I am a research beginner, full of passion and self-motivated. My research interest includes Trustworthy AI, Multimodal LLM, and Agentic System. In addition, I possess a strong curiosity regarding cutting-edge research topics and interdisciplinary applications.
 
@@ -191,7 +191,7 @@ H Liu, Z Wang, **Y Chen**, H Deng, X Tang
 
 # 📖 Education
 
-- *2027.09 - 2032.06 (Expected)*, Graduate, Ph.D. in Cyber Science and Technology, Zhejiang University.
+- *2027.09 - 2032.06 (Expected)*, Graduate, Ph.D. in Cyberspace Security, Zhejiang University.
 - *2024.03 - 2027.06 (Expected)*, Undergraduate, B.Eng in Computer Science and Technology, Xi'an Jiaotong University.
 - *2022.09 - 2027.06 (Expected)*, Undergraduate, B.Arch in Architecture, Politecnico di Milano.
 - *2022.09 - 2027.06 (Expected)*, Undergraduate, B.Arch in Architecture, Xi'an Jiaotong University.
